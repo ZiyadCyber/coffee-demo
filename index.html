@@ -3,47 +3,43 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>كوفي المثال</title>
+  <title>طَلَل | TALAL Coffee</title>
+  <link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@700&family=Cinzel:wght@600&family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
   <style>
-    body { margin: 0; font-family: Tahoma, Arial, sans-serif; background: #16110e; color: #f3e9dc; line-height: 1.7; text-align: center; }
-    nav { display: flex; justify-content: space-between; padding: 16px 24px; border-bottom: 1px solid #3a2e25; }
-    nav a { color: #d9ac66; text-decoration: none; margin-inline-start: 16px; }
-    header { padding: 80px 16px; background: radial-gradient(circle, #4a3020, #16110e 70%); }
-    header h1 { font-size: 44px; color: #d9ac66; margin: 0; }
-    main { max-width: 700px; margin: auto; padding: 16px; }
-    .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
-    .card { border: 1px solid #4a3a2c; border-radius: 16px; padding: 20px 8px; font-size: 18px; }
-    .card span { display: block; font-size: 40px; }
-    .card b { display: block; color: #d9ac66; }
-    .button { display: inline-block; background: #d9ac66; color: #16110e; padding: 12px 32px; border-radius: 30px; text-decoration: none; font-weight: bold; margin-top: 16px; }
-    footer { font-size: 14px; color: #9c8b7a; padding: 32px 16px; }
+    body { margin: 0; font-family: Tajawal, Tahoma, sans-serif; color: #f4e6c8; text-align: center; line-height: 1.8;
+      background: #14241f url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60' fill='none' stroke='%23c9a45c' stroke-opacity='.12'%3E%3Cpath d='M18 18h24v24H18zM30 13l17 17-17 17-17-17z'/%3E%3C/svg%3E"); }
+    .frame { max-width: 700px; margin: 16px auto; padding: 24px 20px; background: #14241ff2; border: 2px solid #c9a45c; outline: 1px solid #c9a45c; outline-offset: 6px; border-radius: 180px 180px 16px 16px; }
+    h1 { font-family: "Aref Ruqaa", serif; font-size: 96px; color: #d9b46a; margin: 40px 0 0; line-height: 1.4; }
+    .en { font-family: Cinzel, serif; font-size: 26px; letter-spacing: 10px; direction: ltr; }
+    .line { color: #c9a45c; margin: 24px 0; letter-spacing: 8px; }
+    h2 { font-family: "Aref Ruqaa", serif; font-size: 36px; color: #d9b46a; margin: 0; }
+    h2 small { display: block; font-family: Cinzel, serif; font-size: 13px; letter-spacing: 6px; color: #f4e6c8; }
+    .item { display: flex; align-items: baseline; gap: 10px; margin: 18px 0; text-align: right; font-size: 20px; }
+    .item i { flex: 1; border-bottom: 2px dotted #c9a45c66; }
+    .item small { display: block; font-size: 13px; color: #b9a98a; direction: ltr; text-align: right; }
+    .item b { color: #d9b46a; }
+    .button { display: inline-block; background: #c9a45c; color: #14241f; padding: 12px 36px; border-radius: 40px; text-decoration: none; font-weight: bold; }
+    footer { font-size: 13px; color: #b9a98a; margin-top: 24px; }
   </style>
 </head>
 <body>
-  <nav>
-    <strong>☕ كوفي المثال</strong>
-    <div><a href="#menu">المنيو</a><a href="#time">الأوقات</a></div>
-  </nav>
-
-  <header>
-    <h1>كوفي المثال</h1>
-    <p>قهوتك على مزاجك</p>
+  <div class="frame">
+    <h1>طَلَل</h1>
+    <div class="en">TALAL COFFEE</div>
+    <p>على أطلال الزمن الجميل.. قهوة</p>
     <a class="button" href="https://wa.me/966500000000">اطلب عبر واتساب</a>
-  </header>
 
-  <main>
-    <h2 id="menu">المنيو</h2>
-    <div class="grid">
-      <div class="card"><span>☕</span>إسبريسو<b>10 ريال</b></div>
-      <div class="card"><span>🥛</span>لاتيه<b>18 ريال</b></div>
-      <div class="card"><span>🫖</span>قهوة مقطرة<b>16 ريال</b></div>
-      <div class="card"><span>🍪</span>كوكيز<b>9 ريال</b></div>
-    </div>
+    <div class="line">✦ ❖ ✦</div>
+    <h2>المنيو<small>MENU</small></h2>
+    <div class="item"><span>إسبريسو<small>Espresso</small></span><i></i><b>10 ريال</b></div>
+    <div class="item"><span>لاتيه<small>Latte</small></span><i></i><b>18 ريال</b></div>
+    <div class="item"><span>قهوة مقطرة<small>Filter Coffee</small></span><i></i><b>16 ريال</b></div>
+    <div class="item"><span>كوكيز<small>Cookies</small></span><i></i><b>9 ريال</b></div>
 
-    <h2 id="time">أوقات العمل</h2>
+    <div class="line">✦ ❖ ✦</div>
+    <h2>أوقات العمل<small>OPENING HOURS</small></h2>
     <p>يومياً من 7 الصباح إلى 12 الليل</p>
-  </main>
-
-  <footer>نموذج تجريبي، الاسم والأسعار للتوضيح فقط</footer>
+    <footer>نموذج تجريبي، الأسعار للتوضيح فقط</footer>
+  </div>
 </body>
 </html>
