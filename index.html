@@ -5,32 +5,43 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>كوفي المثال</title>
   <style>
-    body { margin: 0; font-family: Tahoma, Arial, sans-serif; background: #faf6f0; color: #3b2a20; line-height: 1.8; }
-    header { background: #4b2e20; color: #fff; text-align: center; padding: 48px 16px; }
-    main { max-width: 600px; margin: auto; padding: 16px; }
-    .item { display: flex; justify-content: space-between; border-bottom: 1px solid #ddcfc0; padding: 10px 0; }
-    .button { display: block; text-align: center; background: #1f7a4d; color: #fff; padding: 14px; border-radius: 10px; text-decoration: none; margin-top: 24px; }
-    footer { text-align: center; font-size: 14px; padding: 24px 16px; }
+    body { margin: 0; font-family: Tahoma, Arial, sans-serif; background: #16110e; color: #f3e9dc; line-height: 1.7; text-align: center; }
+    nav { display: flex; justify-content: space-between; padding: 16px 24px; border-bottom: 1px solid #3a2e25; }
+    nav a { color: #d9ac66; text-decoration: none; margin-inline-start: 16px; }
+    header { padding: 80px 16px; background: radial-gradient(circle, #4a3020, #16110e 70%); }
+    header h1 { font-size: 44px; color: #d9ac66; margin: 0; }
+    main { max-width: 700px; margin: auto; padding: 16px; }
+    .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    .card { border: 1px solid #4a3a2c; border-radius: 16px; padding: 20px 8px; font-size: 18px; }
+    .card span { display: block; font-size: 40px; }
+    .card b { display: block; color: #d9ac66; }
+    .button { display: inline-block; background: #d9ac66; color: #16110e; padding: 12px 32px; border-radius: 30px; text-decoration: none; font-weight: bold; margin-top: 16px; }
+    footer { font-size: 14px; color: #9c8b7a; padding: 32px 16px; }
   </style>
 </head>
 <body>
+  <nav>
+    <strong>☕ كوفي المثال</strong>
+    <div><a href="#menu">المنيو</a><a href="#time">الأوقات</a></div>
+  </nav>
+
   <header>
     <h1>كوفي المثال</h1>
     <p>قهوتك على مزاجك</p>
+    <a class="button" href="https://wa.me/966500000000">اطلب عبر واتساب</a>
   </header>
 
   <main>
-    <h2>المنيو</h2>
-    <div class="item"><span>إسبريسو</span><span>10 ريال</span></div>
-    <div class="item"><span>لاتيه</span><span>18 ريال</span></div>
-    <div class="item"><span>قهوة مقطرة</span><span>16 ريال</span></div>
-    <div class="item"><span>كوكيز</span><span>9 ريال</span></div>
+    <h2 id="menu">المنيو</h2>
+    <div class="grid">
+      <div class="card"><span>☕</span>إسبريسو<b>10 ريال</b></div>
+      <div class="card"><span>🥛</span>لاتيه<b>18 ريال</b></div>
+      <div class="card"><span>🫖</span>قهوة مقطرة<b>16 ريال</b></div>
+      <div class="card"><span>🍪</span>كوكيز<b>9 ريال</b></div>
+    </div>
 
-    <h2>أوقات العمل</h2>
+    <h2 id="time">أوقات العمل</h2>
     <p>يومياً من 7 الصباح إلى 12 الليل</p>
-
-    <!-- ضع رقم المحل مكان الأصفار بصيغة 9665XXXXXXXX -->
-    <a class="button" href="https://wa.me/966500000000">اطلب عبر واتساب</a>
   </main>
 
   <footer>نموذج تجريبي، الاسم والأسعار للتوضيح فقط</footer>
